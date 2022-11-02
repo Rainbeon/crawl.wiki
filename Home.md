@@ -12,7 +12,7 @@ Startup page UI improvements (goal is to make the menu more user friendly, as of
       c. make a separate page that these will go on.
    5 Optional**. Figure out where the main menu option logos are stored so we can change them and make it higher rez
 
-Art Shit for da art hoes:
+Art Shit for da art hoes (Optional**):
    1. Make cuter logos and design a cuter layout thats not as scary as a black screen.
 
 ![bruh!!](https://user-images.githubusercontent.com/72474506/199590918-9df3fdbb-7126-4e8a-8557-7ec0ec0e6567.PNG)
