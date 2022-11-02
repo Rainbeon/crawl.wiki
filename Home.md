@@ -9,8 +9,8 @@ Startup page UI improvements (goal is to make the menu more user friendly, as of
    4. Make a unified Settings page
       a. make a cute lil settings gear icon that will appear in the top corner, as it is not that necessary that it needs to be a main menu option
       b. collapse High Scores and Instructions into this page
-      c. make a separate page that these will go on.
-   5 Optional**. Figure out where the main menu option logos are stored so we can change them and make it higher rez
+      c. make a separate page that these will go on. 
+   5. Optional**. Figure out where the main menu option logos are stored so we can change them and make it higher rez
 
 Art Shit for da art hoes (Optional**):
    1. Make cuter logos and design a cuter layout thats not as scary as a black screen.
