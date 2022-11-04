@@ -1,4 +1,4 @@
-Aiden's findings :)
+Aiden's findings :)* 
 Everything on the main menu is under startup.cc:
    entries[] contains the menu options along with the buttons that send the user to different screens.
       entries[0] is Classic Crawl, and entries[1] is choose game seed etc...
