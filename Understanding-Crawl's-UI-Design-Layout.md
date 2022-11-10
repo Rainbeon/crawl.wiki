@@ -1,5 +1,9 @@
 Hey here is a few things that crawl does to make its pages (commands)
 
+!!
+run_layout in ui.cc is what makes the other pages pop up !!! Investigate that to do all the fancy shit !
+!!
+
 coord_def(x, y), z:
    places words in certain spots where x and y and z are integers, obvi x and y move it left/right and up/down, not sure what z does yet.
 
