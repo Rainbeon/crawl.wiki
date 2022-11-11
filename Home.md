@@ -4,7 +4,7 @@ Startup page UI improvements (goal is to make the menu more user friendly, as of
    1. Figure out how it goes from Menu Option (start game, for example) to the next UI screen when you click button
          (Initial Page is created in startup.cc)
          (Race selection is created in newgame.cc)
-           It seems like it uses ui.cc and stuff like run_layout/push_layout
+           a. It seems like it uses ui.cc and stuff like run_layout/push_layout
    2. Figure out how to create a new screen
    3. Collapse similar menu options into one Play Game button/page
       a. Dungeon Crawl button, Select Game Seed button, Tutorial, and Hints Mode button should all be on a second screen that comes up when the player 
